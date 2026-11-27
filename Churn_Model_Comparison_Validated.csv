@@ -1,0 +1,5 @@
+Model,Threshold_Method,Threshold,AUC,Accuracy,Precision,Recall,TP,FP,FN,TN
+Logistic Regression,Default 0.50,0.5,0.8619970,0.8211498,0.6677966,0.5612536,197,98,154,960
+Random Forest,Default 0.50,0.5,0.8626972,0.8261178,0.7007576,0.5270655,185,79,166,979
+Logistic Regression,Validation F1,0.3,0.8619970,0.7721789,0.5285171,0.7920228,278,248,73,810
+Random Forest,Validation F1,0.4,0.8626972,0.8005678,0.5916230,0.6438746,226,156,125,902
